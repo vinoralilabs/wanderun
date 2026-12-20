@@ -1,1 +1,102 @@
-placeholder
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Play Policy Report | Wanderun: Ride the World</title>
+<meta name="description" content="How Wanderun: Ride the World meets Google Play's developer policies: data safety, ads, permissions, content, audience and account details.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><img src="../icon.png" alt="Wanderun app icon"><div><h1>Google Play Policy Report</h1><p>Wanderun: Ride the World · Version 1.0 · com.vinoralilabs.wanderun</p></div></div>
+  <nav><a href="../">Game</a><a href="../privacy/">Privacy policy</a><a href="../terms/">Terms of use</a><a href="./">Policy report</a></nav>
+</div></header>
+<main class="wrap">
+  <p class="muted">Last reviewed: 20 December 2026. This page is a public summary of how the game is built and declared for Google Play. It is published by VINORALILABS for transparency and is not a Google document.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">At a glance</h2>
+    <table>
+      <tr><th>App type</th><td>Game (Arcade / Racing runner)</td></tr>
+      <tr><th>Price</th><td>Free, contains ads, no in-app purchases</td></tr>
+      <tr><th>Target audience</th><td>13 and over</td></tr>
+      <tr><th>Account or sign-in</th><td>None</td></tr>
+      <tr><th>Data collected by the developer</th><td>None (progress stays on the device)</td></tr>
+      <tr><th>Data collected by third-party SDKs</th><td>Google Mobile Ads SDK (AdMob), see below</td></tr>
+      <tr><th>Privacy policy</th><td><a href="../privacy/">vinoralilabs.github.io/wanderun/privacy/</a> (also linked inside the game: About → Privacy policy)</td></tr>
+    </table>
+  </div>
+
+  <h2>1. User data and the Data safety section</h2>
+  <p>The Data safety answers follow Google's published disclosure for the Google Mobile Ads SDK:</p>
+  <table>
+    <tr><th>Category · type</th><th>Collected</th><th>Shared</th><th>Purposes</th></tr>
+    <tr><td>Location · Approximate location (from IP address)</td><td>Yes</td><td>Yes</td><td>Advertising or marketing, Analytics, Fraud prevention, security and compliance</td></tr>
+    <tr><td>App activity · App interactions</td><td>Yes</td><td>Yes</td><td>Advertising or marketing, Analytics, Fraud prevention, security and compliance</td></tr>
+    <tr><td>App info and performance · Crash logs, Diagnostics</td><td>Yes</td><td>Yes</td><td>Analytics, Fraud prevention, security and compliance</td></tr>
+    <tr><td>Device or other IDs · Advertising ID, app set ID</td><td>Yes</td><td>Yes</td><td>Advertising or marketing, Analytics, Fraud prevention, security and compliance</td></tr>
+  </table>
+  <ul>
+    <li>All data is encrypted in transit.</li>
+    <li>The game itself sends no data to the developer.</li>
+    <li>Consent is collected with Google's User Messaging Platform where the law requires it, and the in-game Settings screen has "Ad privacy choices".</li>
+  </ul>
+
+  <h2>2. Ads</h2>
+  <ul>
+    <li><span class="ok">Declared:</span> the app contains ads (Google AdMob).</li>
+    <li>Full-screen (interstitial) ads appear only between runs, on the result screen. They never appear during play, on app launch or in the first three runs, and they are at least three minutes apart.</li>
+    <li>Rewarded ads are optional and clearly labelled ("Revive · watch ad", "Triple coins · watch ad"). The reward is given only after the ad has been watched.</li>
+    <li>Ads are not shown right after a rewarded ad. The game's sound pauses during ads.</li>
+    <li>No ads imitate game controls, system notifications or warnings.</li>
+  </ul>
+
+  <h2>3. Permissions</h2>
+  <p>This is the full list from the final build's manifest:</p>
+  <table>
+    <tr><th>Permission</th><th>Added by</th><th>Why</th></tr>
+    <tr><td>INTERNET, ACCESS_NETWORK_STATE</td><td>Game and Google Mobile Ads SDK</td><td>To load ads</td></tr>
+    <tr><td>com.google.android.gms.permission.AD_ID</td><td>Google Mobile Ads SDK</td><td>Advertising ID for ads</td></tr>
+    <tr><td>ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS</td><td>Google Mobile Ads SDK</td><td>Android Privacy Sandbox ad APIs</td></tr>
+    <tr><td>WAKE_LOCK, FOREGROUND_SERVICE</td><td>Google Play services and AndroidX libraries used by the ads SDK</td><td>Background tasks for ads. The game itself runs no foreground service.</td></tr>
+    <tr><td>VIBRATE</td><td>Game</td><td>Short haptic feedback during play</td></tr>
+  </table>
+  <p>The game does not request location, contacts, camera, microphone, storage, phone, SMS, notifications, accessibility or any other sensitive or runtime permission.</p>
+
+  <h2>4. Content and rating</h2>
+  <ul>
+    <li>Cartoon runner: no violence beyond a cartoon crash and tumble, no blood, no gambling or simulated gambling, no user-generated content, no chat, no sharing between users, no location sharing.</li>
+    <li>Content rating is obtained through the IARC questionnaire in Play Console.</li>
+    <li>All art, characters and levels are original and made for this game. The font Fredoka is used under the SIL Open Font License.</li>
+  </ul>
+
+  <h2>5. Audience and families</h2>
+  <p>The target audience is 13 and over. Because the game has a cartoon animal character, the developer answers Play Console's "appeal to children" question honestly. The developer follows Google Play's Families requirements if Google asks for them, for example for ads and data handling.</p>
+
+  <h2>6. Store listing</h2>
+  <ul>
+    <li>Screenshots and the video come from the real game.</li>
+    <li>The listing has no claims about rankings, awards or other apps, no misleading text and no keyword stuffing.</li>
+    <li>The title, icon and graphics are original and do not imitate other games or brands.</li>
+  </ul>
+
+  <h2>7. Technical requirements</h2>
+  <ul>
+    <li>Android App Bundle (AAB), 64-bit (arm64-v8a).</li>
+    <li>Target API level: the latest required by Google Play. Minimum Android 8.0 (API 26).</li>
+    <li>Signed with Play App Signing.</li>
+  </ul>
+
+  <h2>8. Developer and contact</h2>
+  <ul>
+    <li>Developer: VINORALILABS (organisation account)</li>
+    <li>Email: <a href="mailto:vinoralilabs@gmail.com">vinoralilabs@gmail.com</a></li>
+    <li>App page: <a href="https://vinoralilabs.github.io/wanderun/">vinoralilabs.github.io/wanderun</a></li>
+    <li>Terms of use: <a href="../terms/">vinoralilabs.github.io/wanderun/terms/</a></li>
+  </ul>
+</main>
+<footer><div class="wrap">© 2026 VINORALILABS · <a href="../terms/">Terms of use</a> · <a href="../">Wanderun</a> · <a href="../privacy/">Privacy policy</a></div></footer>
+</body>
+</html>
