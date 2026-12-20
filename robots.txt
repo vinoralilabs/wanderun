@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vinoralilabs.github.io/wanderun/sitemap.xml

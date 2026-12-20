@@ -1,0 +1,10 @@
+# Wanderun: Ride the World
+
+> A free 3D lane runner game for Android by VINORALILABS. Ride 25 different worlds, each with its own vehicle, with Pip the red panda. Swipe to change lanes, jump and duck. Contains ads (Google AdMob); no account, no in-app purchases; progress is saved on the device.
+
+- [App page](https://vinoralilabs.github.io/wanderun/): what the game is, the worlds, quick facts
+- [Privacy policy](https://vinoralilabs.github.io/wanderun/privacy/): data used by ads, choices, children, deletion
+- [Terms of use](https://vinoralilabs.github.io/wanderun/terms/): licence, coins, ads, liability
+- [Policy report](https://vinoralilabs.github.io/wanderun/compliance/): Google Play data safety, ads, permissions, content and audience
+
+Contact: vinoralilabs@gmail.com
